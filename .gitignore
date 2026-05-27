@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
+
+output/filtered/*.wav
+data/All_noisy/
+data/All_original/
